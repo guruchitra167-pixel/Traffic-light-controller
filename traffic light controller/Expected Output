@@ -1,0 +1,4 @@
+Time = 0   | RED = 1 | YELLOW = 0 | GREEN = 0
+Time = 60  | RED = 0 | YELLOW = 0 | GREEN = 1
+Time = 110 | RED = 0 | YELLOW = 1 | GREEN = 0
+Time = 130 | RED = 1 | YELLOW = 0 | GREEN = 0
